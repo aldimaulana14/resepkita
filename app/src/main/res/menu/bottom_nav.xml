@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:title="Home"
+        android:id="@+id/home"
+        android:icon="@drawable/home_24"
+        android:iconTint="@color/primary"/>
+
+    <item android:title="Favorite"
+        android:id="@+id/favorite"
+        android:icon="@drawable/star_comment_24"/>
+
+    <item android:title="Profile"
+        android:id="@+id/profile"
+        android:icon="@drawable/user_24"/>
+</menu>

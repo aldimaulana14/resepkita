@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">ResepKita</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <!-- Nama Makanan -->
+    <string-array name="data_nama">
+        <item>Nasi Goreng Kambing</item>
+        <item>Rendang</item>
+        <item>Sate Ayam</item>
+        <item>Soto</item>
+        <item>Gudeg</item>
+        <item>Pempek</item>
+        <item>Ayam Betutu</item>
+        <item>Mie Aceh</item>
+        <item>Rawon</item>
+        <item>Ayam Taliwang</item>
+    </string-array>
+
+    <!-- Foto Makanan -->
+    <string-array name="data_photo">
+        <item>@drawable/nasi_goreng_kambing</item>
+        <item>@drawable/rendang</item>
+        <item>@drawable/sate_ayam</item>
+        <item>@drawable/soto</item>
+        <item>@drawable/gudeg</item>
+        <item>@drawable/pempek</item>
+        <item>@drawable/ayam_betutu</item>
+        <item>@drawable/mie_aceh</item>
+        <item>@drawable/rawon</item>
+        <item>@drawable/ayam_taliwang</item>
+    </string-array>
+
+    <!-- Bahan Makanan -->
+    <string-array name="data_bahan">
+        <item>Nasi putih, daging kambing cincang, bawang merah, bawang putih, kecap manis, garam, merica, minyak goreng</item>
+        <item>Daging sapi, santan, bawang merah, bawang putih, cabai merah, lengkuas, serai, daun jeruk, garam, gula</item>
+        <item>Daging ayam, tusuk sate, kecap manis, bawang merah, bawang putih, garam, merica, minyak goreng</item>
+        <item>Daging ayam, bihun, kol, wortel, daun bawang, bawang merah, bawang putih, garam, merica, kaldu ayam</item>
+        <item>Nangka muda, santan, gula merah, daun salam, daun pandan, garam</item>
+        <item>Ikan tenggiri, tepung sagu, telur, garam, air, cuka, bawang putih, minyak goreng</item>
+        <item>Ayam utuh, bumbu genep Bali (bawang putih, bawang merah, jahe, kunyit, kemiri, cabai), garam, minyak kelapa</item>
+        <item>Mie telur, daging sapi, bawang merah, bawang putih, cabai, kecap manis, garam, merica, minyak goreng</item>
+        <item>Daging sapi, kluwek, bawang merah, bawang putih, cabai, serai, daun salam, garam, minyak goreng</item>
+        <item>Ayam kampung, cabai merah, bawang putih, bawang merah, terasi, garam, minyak goreng</item>
+    </string-array>
+
+    <!-- Cara Membuat -->
+    <string-array name="data_cara_membuat">
+        <item>1. Tumis bawang merah dan bawang putih hingga harum. 2. Masukkan daging kambing, aduk rata. 3. Tambahkan nasi, kecap, garam, dan merica. 4. Aduk hingga matang dan rata. 5. Sajikan hangat.</item>
+        <item>1. Haluskan bumbu (bawang, cabai, lengkuas, serai). 2. Tumis bumbu hingga harum. 3. Masukkan daging sapi, aduk rata. 4. Tambahkan santan, daun jeruk, garam, dan gula. 5. Masak hingga kuah menyusut dan daging empuk.</item>
+        <item>1. Potong ayam sesuai selera. 2. Tusuk ayam pada tusuk sate. 3. Campur bumbu kecap, bawang, garam, merica. 4. Lumuri ayam dengan bumbu. 5. Bakar atau panggang hingga matang sambil dibolak-balik. 6. Sajikan dengan sambal.</item>
+        <item>1. Rebus ayam hingga matang, angkat dan suwir. 2. Tumis bawang merah dan bawang putih, masukkan sayuran. 3. Tambahkan kaldu ayam, garam, dan merica. 4. Masukkan ayam suwir. 5. Sajikan hangat dengan bihun dan pelengkap.</item>
+        <item>1. Rebus nangka muda hingga empuk. 2. Masak santan dengan gula merah, daun pandan, daun salam, dan garam. 3. Masukkan nangka, masak hingga santan meresap. 4. Sajikan hangat atau dingin.</item>
+        <item>1. Haluskan bawang putih, garam, dan cuka. 2. Campur ikan dengan tepung sagu dan telur. 3. Bentuk sesuai selera. 4. Goreng dalam minyak panas hingga matang. 5. Sajikan dengan cuko atau saus.</item>
+        <item>1. Haluskan bumbu genep. 2. Lumuri ayam dengan bumbu. 3. Bungkus ayam dengan daun pisang. 4. Panggang atau kukus hingga matang. 5. Sajikan hangat.</item>
+        <item>1. Rebus mie hingga matang, tiriskan. 2. Tumis bumbu (bawang, cabai) hingga harum. 3. Masukkan daging sapi, aduk rata. 4. Tambahkan mie, kecap, garam, dan merica. 5. Aduk rata, sajikan hangat.</item>
+        <item>1. Haluskan bumbu kluwek, bawang, cabai, dan serai. 2. Tumis bumbu hingga harum. 3. Masukkan daging sapi, aduk rata. 4. Tambahkan air dan garam, masak hingga daging empuk. 5. Sajikan dengan nasi.</item>
+        <item>1. Haluskan bumbu cabai, bawang, dan terasi. 2. Lumuri ayam dengan bumbu. 3. Goreng atau panggang ayam hingga matang. 4. Sajikan dengan sambal dan lalapan.</item>
+    </string-array>
+
+    <string-array name="data_youtube">
+        <item>https://youtu.be/Z1l0MsiJDwk?si=XhvnXpsaq-QNnhOg</item>
+        <item>https://youtu.be/DMcFqtm1lfY?si=eZRGsElu-TwAbExC</item>
+        <item>https://youtu.be/e5-WcIiO_rQ?si=0aMboB4aIPzIAk0O</item>
+        <item>https://youtu.be/I6KKPcDV5PQ?si=ejd3dOB8bNdRlhyo</item>
+        <item>https://youtu.be/3tGj1B90Uns?si=8GpCq9LaInzFqS3B</item>
+        <item>https://youtu.be/jpBITfn4ce0?si=IPUzEtZWQ2Lmi-AP</item>
+        <item>https://youtu.be/4n-NHxbIZFs?si=ibUzPD0QDRhSzMZg</item>
+        <item>https://youtu.be/OGtn3u23Yjw?si=XChgEqJ9H9wnXRx3</item>
+        <item>https://youtu.be/3ZC3U0TYOhs?si=Iiqc1jmq6GDw7k4j</item>
+        <item>https://youtu.be/Iw_KY_HiQWo?si=pBxcMrZ71OZxi-B-</item>
+
+    </string-array>
+</resources>
